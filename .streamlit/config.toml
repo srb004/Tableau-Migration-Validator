@@ -1,0 +1,12 @@
+# Forces light theme so file chips, download button, and radio dots
+# pick up our blue palette instead of the default dark.
+[theme]
+base = "light"
+primaryColor = "#3b82f6"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#eff6ff"
+textColor = "#1e293b"
+font = "sans serif"
+
+[browser]
+gatherUsageStats = false

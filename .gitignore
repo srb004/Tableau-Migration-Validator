@@ -1,0 +1,39 @@
+# Secrets - never commit
+.env
+*.env.local
+*.secret
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+ENV/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local generated data
+validation_history.db
+validation_history.db-journal
+*.db
+*.db-journal
+exports/
+uploads/
+
+# Streamlit cache
+.streamlit/secrets.toml
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
